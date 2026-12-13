@@ -15,8 +15,6 @@ from fastapi import FastAPI, HTTPException
 from app.schemas import BatchRequest, BatchResponse, ModelInfo, Prediction, TumorFeatures
 from src.data import LABELS, ROOT
 
-import utils.transport
-import utils.session
 MODEL_PATH = Path(os.getenv("MODEL_PATH", ROOT / "models" / "model.joblib"))
 artifact: dict = {}
 
